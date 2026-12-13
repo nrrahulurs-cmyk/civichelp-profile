@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CivicHelp is an independent CivicPulse Bengaluru project developing WhatsApp civic reporting in Kannada and English.">
+  <title>CivicHelp | CivicPulse Bengaluru</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f5f8f4;
+      --ink: #182c25;
+      --accent: #215744;
+      --muted: #38564a;
+      --rule: #a8b9ac;
+      font-family: system-ui, 'Noto Sans Kannada', sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); }
+    main { max-width: 70rem; margin-inline: auto; padding: clamp(1.5rem, 6vw, 5rem); }
+    header { padding-block: 1.25rem 2rem; border-block: .3rem solid var(--accent); }
+    h1 { margin: 0; color: var(--accent); font-size: clamp(3rem, 11vw, 7rem); line-height: 1.08; }
+    header p { margin: .65rem 0 0; font-size: 1.1rem; }
+    .languages { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 3rem; margin-block: 2rem; }
+    section { max-width: 38rem; }
+    section[lang="kn"] { font-family: 'Noto Sans Kannada', 'Kannada Sangam MN', system-ui, sans-serif; }
+    h2 { margin: 0 0 .65rem; font-size: clamp(1.25rem, 3vw, 1.7rem); line-height: 1.5; }
+    p { margin: 0 0 1rem; font-size: 1.05rem; line-height: 1.65; }
+    .status { color: var(--muted); border-top: 1px solid var(--rule); padding-top: 1rem; }
+    @media (max-width: 42rem) { .languages { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>CivicHelp</h1>
+      <p>An independent project from CivicPulse Bengaluru</p>
+    </header>
+    <div class="languages">
+      <section aria-labelledby="reporting-en">
+        <h2 id="reporting-en">Civic reporting for Bengaluru</h2>
+        <p>CivicHelp is developing a WhatsApp service for reporting local issues such as potholes, waste collection, streetlights, and drainage. The project supports Kannada and English.</p>
+        <p class="status">CivicHelp is in development. Public WhatsApp reporting is currently unavailable.</p>
+      </section>
+      <section lang="kn" aria-labelledby="reporting-kn">
+        <h2 id="reporting-kn">ಬೆಂಗಳೂರಿನ ನಾಗರಿಕ ಸಮಸ್ಯೆಗಳ ವರದಿ</h2>
+        <p>ರಸ್ತೆ ಗುಂಡಿಗಳು, ತ್ಯಾಜ್ಯ ಸಂಗ್ರಹ, ಬೀದಿ ದೀಪಗಳು ಮತ್ತು ಚರಂಡಿಯಂತಹ ಸ್ಥಳೀಯ ಸಮಸ್ಯೆಗಳನ್ನು ವರದಿ ಮಾಡಲು ಸಿವಿಕ್‌ಹೆಲ್ಪ್ ವಾಟ್ಸಾಪ್ ಸೇವೆಯನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸುತ್ತಿದೆ. ಈ ಯೋಜನೆಯು ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್ ಭಾಷೆಗಳನ್ನು ಬೆಂಬಲಿಸುತ್ತದೆ.</p>
+        <p class="status">ಸಿವಿಕ್‌ಹೆಲ್ಪ್ ಅಭಿವೃದ್ಧಿಯಲ್ಲಿದೆ. ಸಾರ್ವಜನಿಕರಿಗೆ ವಾಟ್ಸಾಪ್ ಮೂಲಕ ದೂರು ಸಲ್ಲಿಸುವ ಸೌಲಭ್ಯ ಸದ್ಯಕ್ಕೆ ಲಭ್ಯವಿಲ್ಲ.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
